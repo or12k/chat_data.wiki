@@ -1,20 +1,29 @@
 # Welcome to the chat_data wiki!
 
-## 1.  write a description of it-What do you want to make?
- 
-that gives you a good enough idea to keep going in the planning process.
+## 1. A description of it.
 
-## 2. What technology will you use? make a list (languages/libraries/environments)
+I want to create a program that go over Whatsapp chats, and create a database from the chat logs.
+sort the data in rows-  chat content, author,  date, time and attached files. 
+and open the database and preform search.
 
-## 3.  figure out what you're actually making- What features will it include?- the real planning
+## 2.Make a list of technology you will use.
+   languages:
+* python
+* sql
+* ?
+   libraries:
+* regex
+* sqlite3
+* time
+*?
+   environments:
+*?
 
- what will it look like, what features it will include, what features it won't include.
+## 3. What features will it include?- the real planning
 
- make "mock-ups"  - 
-sketches that look like the thing you're making
-sketched each scene separately and drew arrows between them to show how one scene leads to another. Those arrows will help understand what logic is needed in the program to go between program states.
 
-use those mock-ups to help you make a feature list, where you think of every feature in your program, and make it into a list.
+
+ make "mock-ups"  - or pseudo description
 
 ## 4. decide which features are the most important- what features must it include?
 
