@@ -11,7 +11,8 @@ main points to include in your Project requirement document:
 ## 3 Assumptions. 
 Create a list of technical or business assumptions that the team might have.
     
-## 4 User Stories. List or link user stories that are required for the project. A user story is a document written from the point of view of a person using your software product. The user story is a short description of customer actions and results they want to achieve.
+## 4 User Stories.
+ List or link user stories that are required for the project. A user story is a document written from the point of view of a person using your software product. The user story is a short description of customer actions and results they want to achieve.
     
 ## 5 Acceptance criteria.
  Those are the conditions that indicate a user story is completed. The main purpose of acceptance criteria is to define a satisfactory result for a usage scenario from the end-user perspective. Check our dedicated article on acceptance criteria to learn more.
