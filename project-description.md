@@ -15,28 +15,26 @@ and open the database and preform search.
 * regex
 * sqlite3
 * time
-*?
+*pandas?
    environments:
 *?
 
 ## 3. What features will it include?- the real planning
 
-
-
- make "mock-ups"  - or pseudo description
+table display
+search option 
+diagrams
+parsing text
+automated parsing
+keyword search
 
 ## 4. decide which features are the most important- what features must it include?
 
-ask yourself these questions:
-
-    If I shared this with a friend, which features would I want to make sure were working?
-    Which features am I the most excited about building?
-    Which features are the most unique to my program?
-    Which features will I learn the most from implementing?
-    Are there any features that seem too far beyond my current skill level?
-
-Then, go through your feature list from the last step, and either order the list or add a rank to each feature.
-You can also turn your prioritized list into project versions, so you can easily see what you need to implement in each versions.
+* parsing
+* visual representation
+* searching key word
+* comparing text
+* extracting the data to new file
 
 ## 5.figure out the "high level architecture" of your program  How will you implement it?
 
