@@ -43,7 +43,7 @@ functions-
 
 ## 6. write your whole program in pseudo-code first.
 
-1.open a chat text file and read through it.
+### 1.open a chat text file and read through it.
 2.parse the text file with regex to 4 groups
 2.1 date
 2.2 time
